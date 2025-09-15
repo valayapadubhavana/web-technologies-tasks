@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Map Example</title>
+</head>
+<body>
+
+  <h2>Clickable Image Map Example</h2>
+  <p>Click on Instagram or Wikipedia areas inside the image below 👇</p>
+
+  <div style="text-align:center;">
+    <!-- Image with usemap -->
+    <img src="IMAGE.png" usemap="#samplemap" alt="Clickable Map Example" style="border: 2px solid #ccc;">
+  </div>
+
+  <!-- Define map -->
+  <map name="samplemap">
+    <!-- Rectangle hotspot (Instagram) -->
+    <area shape="rect" coords="100,100,300,250" href="https://www.instagram.com" alt="Instagram" target="_blank">
+
+    <!-- Circle hotspot (Wikipedia) -->
+    <area shape="circle" coords="500,250,70" href="https://www.wikipedia.org" alt="Wikipedia" target="_blank">
+  </map>
+
+</body>
+</html>

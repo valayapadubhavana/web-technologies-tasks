@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+  <style>
+    body {
+      background: #f0f0f0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .calculator {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px gray;
+      width: 250px;
+      text-align: center;
+    }
+    input[type="text"] {
+      width: 220px;
+      height: 40px;
+      text-align: right;
+      font-size: 18px;
+      margin-bottom: 10px;
+      padding: 5px;
+    }
+    .numbers, .symbols {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+    .numbers input[type="button"] {
+      width: 60px;
+      height: 50px;
+      font-size: 18px;
+      margin: 3px;
+    }
+    .symbols input[type="button"] {
+      width: 50px;
+      height: 50px;
+      font-size: 18px;
+      margin: 3px;
+      background: #eee;
+    }
+  </style>
+</head>
+<body>
+  <div class="calculator">
+    <h2>Calculator</h2>
+    <input type="text" id="result" readonly><br>
+
+    <!-- Numbers Section -->
+    <div class="numbers">
+      <input type="button" value="1" onclick="append('1')">
+      <input type="button" value="2" onclick="append('2')">
+      <input type="button" value="3" onclick="append('3')">
+      <input type="button" value="4" onclick="append('4')">
+      <input type="button" value="5" onclick="append('5')">
+      <input type="button" value="6" onclick="append('6')">
+      <input type="button" value="7" onclick="append('7')">
+      <input type="button" value="8" onclick="append('8')">
+      <input type="button" value="9" onclick="append('9')">
+      <input type="button" value="0" onclick="append('0')">
+    </div>
+
+    <!-- Symbols Section -->
+    <div class="symbols">
+      <input type="button" value="+" onclick="append('+')">
+      <input type="button" value="-" onclick="append('-')">
+      <input type="button" value="*" onclick="append('*')">
+      <input type="button" value="/" onclick="append('/')">
+      <input type="button" value="C" onclick="clearResult()">
+      <input type="button" value="=" onclick="calculate()">
+    </div>
+  </div>
+
+  <script>
+    function append(val) {
+      document.getElementById("result").value += val;
+    }
+    function clearResult() {
+      document.getElementById("result").value = "";
+    }
+    function calculate() {
+      try {
+        let res = document.getElementById("result").value;
+        document.getElementById("result").value = eval(res);
+      } catch {
+        document.getElementById("result").value = "Error";
+      }
+    }
+  </script>
+</body>
+</html>

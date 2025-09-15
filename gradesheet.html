@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Grade Sheet</title>
+    <style>
+        body {
+            margin: 50px;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            text-align: center;
+            position: relative;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-weight: bold;
+        }
+
+        header small {
+            font-size: 0.9em;
+        }
+
+        header img {
+            position: absolute;
+            right: 0;
+            top: 0;
+            height: 100px;
+            width: auto;
+            border: 1px solid #000;
+            padding: 5px;
+        }
+
+        section:first-of-type {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+
+        table th {
+            text-align: left;
+            padding: 5px 0;
+            border-top: 2px solid black;
+            border-bottom: 2px solid black;
+        }
+
+        table td {
+            padding: 5px 0;
+        }
+
+        section:nth-of-type(2) {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 50px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        section:nth-of-type(2) div:first-child {
+            display: grid;
+            grid-template-columns: auto auto;
+            gap: 8px 20px;
+        }
+
+        section:nth-of-type(2) label {
+            font-weight: bold;
+            font-size: 0.9em;
+            text-align: right;
+        }
+
+        section:nth-of-type(2) input {
+            width: 80px;
+            padding: 5px;
+            font-size: 0.85em;
+            text-align: center;
+            border: 2px solid #000;
+            border-radius: 4px;
+        }
+
+        p {
+            font-size: 1em;
+            line-height: 1.5em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MOHAN BABU UNIVERSITY</h1>
+        <small>Sree Sainath Nagar, Tirupati – 517 102, A.P.</small>
+        <h1>GRADE CARD</h1>
+        <small>IV-Semester - May-2025</small>
+        <img src="https://cdn1.vectorstock.com/i/1000x1000/75/75/student-icon-female-person-profile-avatar-vector-25957575.jpg" alt="profile id">
+    </header>
+
+    <section>
+        <div>
+            Student Name: <strong>VALAYAPADU BHAVANA</strong><br>
+            Roll Number: <strong>23102A030127</strong><br>
+            Program Name: <strong>B.Tech. - Computer Science and Engineering (Data Science)</strong>
+        </div>
+        <div style="text-align: right;">
+            Father's Name: <strong>VALAYAPADU ANANDAM</strong><br>
+            Academic Year: <strong>2025-2026</strong><br>
+            Mother's Name: <strong>VALAYAPADU PARVATHI</strong>
+        </div>
+    </section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Credits</th>
+                <th>Grade Point</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>22IT10001</td>
+                <td>SOFTWARE ENGINEERING</td>
+                <td>3</td>
+                <td>9</td>
+                <td>A+</td>
+            </tr>
+            <tr>
+                <td>22CS10501</td>
+                <td>R PROGRAMMING</td>
+                <td>2</td>
+                <td>10</td>
+                <td>O</td>
+            </tr>
+            <tr>
+                <td>22CS102005</td>
+                <td>DATABASE MANAGEMENT SYSTEMS</td>
+                <td>4</td>
+                <td>10</td>
+                <td>O</td>
+            </tr>
+            <tr>
+                <td>22CB10002</td>
+                <td>COMPUTER NETWORKS</td>
+                <td>4</td>
+                <td>10</td>
+                <td>O</td>
+            </tr>
+            <tr>
+                <td>22AI10002</td>
+                <td>THEORY OF COMPUTATION</td>
+                <td>3</td>
+                <td>9</td>
+                <td>A+</td>
+            </tr>
+            <tr>
+                <td>22MM101004</td>
+                <td>STATISTICS FOR ENGINEERS</td>
+                <td>3</td>
+                <td>10</td>
+                <td>O</td>
+            </tr>
+            <tr>
+                <td>22ME107104M</td>
+                <td>MANAGING INNOVATION AND ENTREPRENEURSHIP</td>
+                <td>3</td>
+                <td>10</td>
+                <td>O</td>
+            </tr>
+            <tr>
+                <td>22CE107601M</td>
+                <td>ENVIRONMENTAL SCIENCE*</td>
+                <td>2</td>
+                <td>9</td>
+                <td>A+</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <section>
+        <div>
+            <label>Credits Registered / Completed</label>
+            <input type="text" value="24 / 24">
+
+            <label>Credits Registered</label>
+            <input type="text" value="24">
+
+            <label>Credits Completed</label>
+            <input type="text" value="24">
+
+            <label>CGPA</label>
+            <input type="text" value="9.19">
+        </div>
+
+        <div>
+            <label>SGPA</label>
+            <input type="text" value="9.73">
+        </div>
+    </section>
+
+    <hr>
+
+    <p>
+        <strong>Note - Please refer to the University's regulation document, which outlines the official
+            grading scale and associated criteria.</strong>
+    </p>
+
+    <p>
+        <strong>The other symbols and reports used are as follows:</strong><br>
+        SGPA: Semester Grade Point Average &nbsp;&nbsp;&nbsp; CGPA: Cumulative Grade Point Average
+    </p>
+
+    <p>
+        <strong>Disclaimer</strong>: The student will be wholly responsible for the consistency of data in the
+        grade-sheet while submitting to the third parties.
+    </p>
+
+    <p>Date: 20/08/2025</p>
+
+</body>
+
+</html>

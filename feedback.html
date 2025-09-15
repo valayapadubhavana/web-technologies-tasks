@@ -1,0 +1,72 @@
+<html>
+    <head>
+        <title>
+            survey
+        </title>
+        <style>
+            h1 {
+              font-size:xx-large;
+              font-style: bold;
+              text-align: center;
+              color: rgb(23, 23, 22);
+            }
+            form {
+                
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 420px;
+    }
+     input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      box-sizing: border-box;
+      box-shadow: inset;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 12px;
+      margin-bottom: 6px;
+    }
+    
+            </style>
+    </head>
+    <body>
+      
+        <h1>Customer Feedback form</h1>
+          <form>
+    <h2>Product Feedback Form</h2>
+    
+    <label for="product">Product Name:</label>
+    <input type="text" id="product" name="product" placeholder="Enter product name" required>
+    
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+    
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    
+    <label for="rating">Rate the Product:</label>
+    <select id="rating" name="rating" required>
+      <option value="">Select</option>
+     <option value="excellent">Excellent</option>
+<option value="good">Good</option>
+<option value="average">Average</option>
+<option value="poor">Poor</option>
+<option value="very-poor">Very Poor</option>
+
+    </select>
+    
+    <label for="comments">Your Feedback:</label>
+    <textarea id="comments" name="comments" placeholder="Write your feedback here"></textarea><br><br>
+    
+    <button type="submit">Submit Feedback</button>
+  </form>
+       
+    </body>
+</html>
